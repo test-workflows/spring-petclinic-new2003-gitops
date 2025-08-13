@@ -1,0 +1,6 @@
+petclinic:
+  # This image tag can be automatically updated by invoking the workflow
+  # included in this repository 
+  image: quay.io/gfarache/spring-petclinic-new2003
+  tag: latest 
+  replicas: 1
